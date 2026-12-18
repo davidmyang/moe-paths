@@ -1,4 +1,3 @@
-# AI GENERATED CODE
 """Greedy residual sets from one unablated acts file.
 
 Each prompt and layer gets the sets of size 1..k. Size m is the m experts

@@ -38,11 +38,10 @@ KL is full-vocabulary next-token KL(clean ‖ intervention) in nats. The saved t
 - In the region figures, E, M and L mean the early, middle and late thirds. Combined labels denote unions. The left panel uses all 500 prompts. The right panel separates the pilot and confirmation batches.
 - FM selects experts by greedy reconstruction of the clean weighted output at relative error ≤ 0.2. SM uses weighted output norm, GM uses gate weight and RM samples active experts. All four use the FM width at each prompt and layer. Set agreement ignores ordering. The matched-width comparison plots recompute the Qwen comparison and extend its layout to OLMoE and DeepSeek.
 - The study uses 10,000 group bootstrap draws with seed 0. Groups link prompts sharing a function or argument name. There are 88 groups in the full corpus and 87 in the confirmation. The mass-fit comparison instead resamples prompts with the same draw count and seed.
-- The held-out and confirmation experiments reuse the same corpus. See [the study results](RQ1_RESULTS.md) for interpretation and limitations.
 
 ## Running new experiments
 
-These optional commands load a checkpoint. The Qwen FP8 runs used a GPU with compute capability of at least 8.9 and a 48 GB memory request. The DeepSeek loader enables `trust_remote_code` for its checkpoint. Review that modeling code before running DeepSeek.
+These optional commands load a checkpoint. The Qwen FP8 runs used a GPU with compute capability of at least 8.9 and a 48 GB memory request (We quantize to speed up wait time for GPUs). The DeepSeek loader enables `trust_remote_code` for its checkpoint. Review that modeling code before running DeepSeek.
 
 Record post-ablation paths for OLMoE using the paper config.
 

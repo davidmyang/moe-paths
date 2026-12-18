@@ -73,6 +73,7 @@ def _gpt_oss_route(router, hidden_states, row_mask, mode: str, bias_strength: fl
     scatters them into a dense score vector. A forward hook sees that pair
     after the choice is made, so ablation has to live in this replacement.
     """
+    # GPT was not ran for the paper but we intend include it in the future
     flat = hidden_states.reshape(-1, router.hidden_dim)
     logits = F.linear(flat, router.weight, router.bias)
     if row_mask is not None and row_mask.any():
