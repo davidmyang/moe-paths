@@ -1,6 +1,6 @@
 # MoE Pathway
 
-How many experts does a mixture-of-experts model need to preserve its next-token prediction at the colon in a Python type annotation?
+How many active experts does a mixture-of-experts model need to preserve its next-token prediction at the colon in a Python type annotation? Towards establishing the necessity and sufficiency of routing paths, we provide preliminary evidence that retaining a shared subset of experts across layers preserves the model's predictive behavior, while ablating reconstruction-selected experts (experts chosen to approximate full MoE pass output) causes greater damage than removing the same number of randomly selected active experts.
 
 This repository contains the prompts, routing interventions, saved measurements and figure code for experiments with **Qwen3-30B-A3B-FP8**, **OLMoE-1B-7B** and **DeepSeek-MoE-16B**. The intervention applies only at the final colon. A *keep* mask restricts routing to selected experts. An *ablation* blocks those experts and lets the router fill the open slots.
 
